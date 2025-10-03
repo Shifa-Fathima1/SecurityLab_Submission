@@ -1,0 +1,3 @@
+1.Learn basics Node.js so i can run backen programe and i can understand srever.
+2.Get comfortable with git(init,add,commit,push)so i can unpload code to git easly.
+3.simplely write docs and test so they can understand the code easly.
